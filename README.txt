@@ -12,4 +12,5 @@ Content
 matlab - contains MATLAB/mex implementation of the algorithm, you need the fftw3.h header to compile the mex file via
 	 mex ringRm.cpp -lfftw3
          this usually links to MATLAB's libfftw3 library
-fsl - contains an implementation within the FSL framework, you need fsl sources to compile ...
+fsl - contains an implementation within the FSL framework, you need fsl sources to compile, but 
+      a binary is included compiled on a 64bit linux system (kubuntu)
